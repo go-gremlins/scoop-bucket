@@ -1,0 +1,29 @@
+{
+    "version": "0.8.0",
+    "architecture": {
+        "32bit": {
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_386.zip",
+            "bin": [
+                "gremlins.exe"
+            ],
+            "hash": "be92398f6306ac0c4bf24063d8f87939d5a31fb62aaf5ae733595a1e763cd09b"
+        },
+        "64bit": {
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_amd64.zip",
+            "bin": [
+                "gremlins.exe"
+            ],
+            "hash": "248803346c77ac031fc73c3b8a3830b4588de716668a14789f55b0fc2546f842"
+        },
+        "arm64": {
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_arm64.zip",
+            "bin": [
+                "gremlins.exe"
+            ],
+            "hash": "e2808b5f90924890999b83471194a48a1099af5493b9ee4b7882e65b535d5ef3"
+        }
+    },
+    "homepage": "https://gremlins.dev",
+    "license": "Apache-2.0",
+    "description": "A mutation testing tool for Go."
+}
