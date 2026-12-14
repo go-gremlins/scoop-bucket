@@ -1,26 +1,26 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_386.zip",
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.9.0/gremlins_0.9.0_windows_386.zip",
             "bin": [
                 "gremlins.exe"
             ],
-            "hash": "be92398f6306ac0c4bf24063d8f87939d5a31fb62aaf5ae733595a1e763cd09b"
+            "hash": "e6f8d419665a0ce3c7a595acc410a1a5e05233149dda73526b1cd0a67f997f0e"
         },
         "64bit": {
-            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_amd64.zip",
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.9.0/gremlins_0.9.0_windows_amd64.zip",
             "bin": [
                 "gremlins.exe"
             ],
-            "hash": "248803346c77ac031fc73c3b8a3830b4588de716668a14789f55b0fc2546f842"
+            "hash": "f4f10350e46d9f1a2e6dea9dd7445b924c1e401ccaa3a82becfcc8a4e1ee4f4b"
         },
         "arm64": {
-            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.8.0/gremlins_0.8.0_windows_arm64.zip",
+            "url": "https://github.com/go-gremlins/gremlins/releases/download/v0.9.0/gremlins_0.9.0_windows_arm64.zip",
             "bin": [
                 "gremlins.exe"
             ],
-            "hash": "e2808b5f90924890999b83471194a48a1099af5493b9ee4b7882e65b535d5ef3"
+            "hash": "ff26d4b128dc7fffba7ccae15836771cf1efa92a2fa362fe885c2dee0ce8652c"
         }
     },
     "homepage": "https://gremlins.dev",
